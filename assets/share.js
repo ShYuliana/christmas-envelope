@@ -22,7 +22,7 @@ form.addEventListener('input', () => {
   result.hidden = true;
 });
 
-form.addEventListener('submit', event => {
+form.addEventListener('submit', async event => {
   event.preventDefault();
   const text = message.value.trim();
   if (!text || text.split('\n').length > 6) {
@@ -31,9 +31,10 @@ form.addEventListener('submit', event => {
     return;
   }
 
-  const recipientLanguage = cardInterfaceLanguage(detectMessageLanguage(text));
+  const detectedLanguage = await detectMessageLanguage(text);
+  if (message.value.trim() !== text) return;
   const card = new URL(base.protocol === 'file:' ? '../index.html' : '../', base);
-  card.hash = new URLSearchParams({note: text, lang: recipientLanguage}).toString();
+  card.hash = new URLSearchParams({note: text, language: detectedLanguage || 'en'}).toString();
   link.value = card.href;
   openCard.href = card.href;
   status.textContent = '';
