@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Holiday card and letter</title>
+  <link rel="stylesheet" href="../assets/share.css">
+  <script src="../assets/tinyld-language-model.js" defer></script>
+  <script src="../assets/language.js" defer></script>
+  <script src="../assets/share.js" defer></script>
+</head>
+<body>
+  <div class="page">
+    <div class="decoration" aria-hidden="true">
+      <img class="dot dot-sky-left" src="../assets/ornament-4.png" alt="">
+      <img class="dot dot-blue-left" src="../assets/ornament-5.png" alt="">
+      <img class="dot dot-lime-top" src="../assets/ornament-3.png" alt="">
+      <img class="dot dot-red-right" src="../assets/ornament-1.png" alt="">
+      <img class="dot dot-yellow-left" src="../assets/ornament-2.png" alt="">
+      <img class="dot dot-blue-middle" src="../assets/ornament-5.png" alt="">
+      <img class="dot dot-yellow-right" src="../assets/ornament-2.png" alt="">
+      <img class="dot dot-sky-right" src="../assets/ornament-4.png" alt="">
+      <img class="dot dot-lime-bottom" src="../assets/ornament-3.png" alt="">
+      <img class="dot dot-yellow-bottom" src="../assets/ornament-2.png" alt="">
+    </div>
+    <main>
+      <h1>Holiday card</h1>
+      <form id="create-card">
+        <label for="message">Message inside the envelope</label>
+        <textarea id="message" name="message" maxlength="220" aria-describedby="message-language count" required>Happy holidays!</textarea>
+        <div class="message-meta">
+          <p id="message-language">The card automatically chooses its interface language based on your message (Chinese, English, French, German, Italian or Russian). For other languages, the interface stays in English.</p>
+          <span id="count">15/220</span>
+        </div>
+        <button type="submit">Create a link</button>
+      </form>
+      <section id="share-result" aria-label="Card link" hidden>
+        <label for="share-url">Link to share</label>
+        <input id="share-url" type="url" readonly>
+        <div class="actions">
+          <button id="copy-link" type="button">Copy link</button>
+          <a class="button button-secondary" id="open-card" target="_blank" rel="noopener noreferrer">Open the card</a>
+        </div>
+        <p class="muted" id="status" role="status"></p>
+        <p class="muted share-tip"><strong>Tip:</strong> If the link feels too long, paste it into a <a href="https://www.qrcode-monkey.com/" target="_blank" rel="noopener noreferrer">free QR code generator</a> and share the QR code instead.</p>
+        <p class="muted" id="preview-help" hidden>To share your card, create the link on the published page.</p>
+      </section>
+      <section class="own-template" aria-labelledby="own-title">
+        <h2 id="own-title">How to make your own card</h2>
+        <p>Unzip the holiday template and open its folder in Codex. Open README.md for a prompt you can copy and a list of files to attach.</p>
+        <div class="download-row">
+          <img class="download-star" src="../assets/ornament-6.png" alt="">
+          <a class="template-download" href="envelope-codex-template.zip" download>Download the holiday template</a>
+        </div>
+      </section>
+      <footer class="creator-credit">Made by <a href="https://www.instagram.com/iuliana.design/" target="_blank" rel="noopener noreferrer">@iuliana.design</a></footer>
+    </main>
+  </div>
+</body>
+</html>
