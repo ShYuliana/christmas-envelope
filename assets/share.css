@@ -1,14 +1,15 @@
 @font-face {
   font-family: "Valera Sans";
-  src: url("valera-sans-light.otf") format("opentype");
+  src: url("valera-sans-light.woff2") format("woff2"),
+       url("valera-sans-light.otf") format("opentype");
   font-weight: 300;
-  font-display: optional;
+  font-display: swap;
 }
 
 @font-face {
   font-family: "Letter Hoefler";
   src: url("hoefler-text.ttf") format("truetype");
-  font-display: optional;
+  font-display: swap;
 }
 
 @font-face {
